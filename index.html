@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>自动贩卖机</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="machine">
+    <header class="machine-header">
+      <h1>🥤 自动贩卖机</h1>
+      <div class="balance-panel">
+        <span class="balance-label">当前余额</span>
+        <span class="balance-value" id="balance">0.00</span>
+        <span class="balance-unit">元</span>
+      </div>
+    </header>
+
+    <section class="coin-section">
+      <h2>投币</h2>
+      <div class="coin-buttons" id="coinButtons">
+        <button class="coin" data-amount="0.5">0.5 元</button>
+        <button class="coin" data-amount="1">1 元</button>
+        <button class="coin" data-amount="2">2 元</button>
+        <button class="coin" data-amount="5">5 元</button>
+        <button class="coin" data-amount="10">10 元</button>
+        <button class="coin" data-amount="20">20 元</button>
+      </div>
+    </section>
+
+    <section class="goods-section">
+      <h2>商品</h2>
+      <div class="goods-grid" id="goodsGrid"></div>
+    </section>
+
+    <section class="action-section">
+      <button class="btn btn-refund" id="refundBtn">退币找零</button>
+      <button class="btn btn-record" id="clearRecordBtn">清空记录</button>
+    </section>
+
+    <section class="record-section">
+      <h2>交易记录</h2>
+      <ul class="record-list" id="recordList">
+        <li class="record-empty">暂无交易记录</li>
+      </ul>
+    </section>
+  </main>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
